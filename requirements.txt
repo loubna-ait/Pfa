@@ -1,0 +1,10 @@
+tensorflow>=2.12
+tf-keras
+opencv-python
+numpy
+matplotlib
+seaborn
+scikit-learn
+streamlit>=1.30
+pandas
+Pillow
